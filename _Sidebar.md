@@ -24,3 +24,15 @@
     * [Quality Check](https://github.com/DAWGPSU/DAWG_workshop/wiki/Data-processing#quality-check)
     * [Adapter Removal](https://github.com/DAWGPSU/DAWG_workshop/wiki/Data-processing#adapter-removal)
   * [[Taxonomy alignment tools]]
+
+----------------------------------
+* Amplicon sequencing workshop
+  * [[Data processing (DADA2)]]
+  * [[Basic analyses]]
+    * [Overall composition]
+    * [Alpha diversity]
+    * [Beta diversity]
+  * [[Advanced analyses]]
+    * [Differential abundance test (ALDEx2)]
+    * [Network analysis]
+    * [Machine learning]
