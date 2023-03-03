@@ -9,8 +9,14 @@
          * [Launch Rstudio server](https://github.com/DAWGPSU/DAWG_workshop/wiki/Roar-configuration#launch-rstudio-server)
   * [[Basic Unix command]]
   * [[Submitting Job to Roar]]
-    * [Interactive desktop](https://github.com/DAWGPSU/DAWG_workshop/wiki/Submitting-Job-to-Roar#1-using-interactive-desktop)
+    * [Using interactive desktop](https://github.com/DAWGPSU/DAWG_workshop/wiki/Submitting-Job-to-Roar#1-using-interactive-desktop)
+    * [Using qsub](https://github.com/DAWGPSU/DAWG_workshop/wiki/Submitting-Job-to-Roar#2-using-qsub)
+      * [Interacitve mode](https://github.com/DAWGPSU/DAWG_workshop/wiki/Submitting-Job-to-Roar#2-1-interactive-mode)
+      * [Script mode](https://github.com/DAWGPSU/DAWG_workshop/wiki/Submitting-Job-to-Roar#2-2-script-mode)
   * [[Conda installation]]
+    * [miniconda3 installation](https://github.com/DAWGPSU/DAWG_workshop/wiki/Conda-installation#1-miniconda3-installation)
+      * [mamba installation](https://github.com/DAWGPSU/DAWG_workshop/wiki/Conda-installation#1-1-mamba-installation)
+      * [[1-2. package installation]]
   * [[Data processing]]
   * [[Taxonomy alignment tools]]
 ---------------------------------
