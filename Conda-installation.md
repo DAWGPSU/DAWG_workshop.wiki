@@ -82,12 +82,35 @@ Now you can see your (base) has changed to (DAWG) - your environment name
 
 Now you can install packages for the specific environment.
 
-You will automatically return to your base environment if you close your terminal/shell and restart. Also, you can always deactivate one environment and activate other environments
+You will automatically return to your base environment if you close your terminal/shell and restart. Also, you can always deactivate one environment and activate other environments.
 
 ```
 conda deactivate
 ```
 
-
 ##  1-1. mamba installation
+
+Even though you can download and install the bioinformatics package via the conda installer, I prefer to use Mamba, which is a reimplementation of the conda package manager in C++. It provides faster and more convenient installation 
+
+** Install mamba using conda **
+
+Ironically, you need conda to install mamba. As I mentioned, you can always use conda installer to install any conda packages. 
+
+```
+conda install -c conda-forge mamba
+```
+![image](https://user-images.githubusercontent.com/126822453/222800684-ee0c40fe-bc4a-4637-a4d4-fda159447a25.png)
+
+If you see below, you are good to go.
+
+```
+Preparing transaction: done
+Verifying transaction: done
+Executing transaction: done
+```
+
+
+
+
+
 ##  1-2. package installation
