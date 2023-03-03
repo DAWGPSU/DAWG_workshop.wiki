@@ -19,13 +19,15 @@ of them, but we will use "Roar" still)
 7. Click "Submit"
 8. Wait 1-2 business days and you will get an email to be approved
 
-# Access to Roar (Unix command line)
+# Access to Roar 
 
 There are a few different ways to access Roar. You can connect via i) ssh, ii) interactive desktop, iii) ACI Shell Access.
 
 ## Set up ssh connection
 
-**For Mac**
+Please note that we are connecting the "**submission portal**," the batch portion of Roar. You CANNOT use the full resources of computation power if you run your job from the submission portal, and it is highly not recommended. In the later part of the instruction, we will also cover how to submit your job using the "qsub" command. You can still navigate your files, and delete and organize files. 
+
+**For Mac and Linux**
 
 1. Open 'terminal'
 2. Type the following command
@@ -43,3 +45,51 @@ ssh <your penn state account(i.e., abc1234)>@submit.aci.ics.psu.edu
 4. You are good to go!
 
 ![image](https://user-images.githubusercontent.com/126822453/222590400-5b27b8db-41f1-40bc-90a5-a581f0ef7d37.png)
+
+**For Windows**
+
+For Windows users, you need external programs to connect SSH ([Putty](https://www.putty.org)). Alternatively, you can install and use Ubuntu on your machine. If you have ubuntu installed from the app store, you can follow the instruction above as Linux OS.
+
+1. Install and open the Putty
+
+![image](https://user-images.githubusercontent.com/126822453/222592163-9d18ac84-518b-43f2-bb40-84b273ecc0ba.png)
+
+2. You can log in to the Roar by using the below - 
+  * Host Name - submit.aci.ics.psu.edu
+  * Connection type - SSH 
+  * Username (login as) - your PSU username (i.e., abc1234)
+  * Password - your PSU password
+
+3. The system will ask you for 2-factor authentication via the Duo app once you open the windows. Once authentication is completed, you should be connected to Roar. 
+
+## ACI shell access
+
+You can connect to the submission portal via web-based shell access. It is very similar to SSH, so consider using this approach if you have a problem connecting via SSH. 
+
+1. Go to https://portal2.aci.ics.psu.edu
+2. Click "Clusters" from the top menu, then click ">_ACI Shell Access"
+
+<img width="550" alt="image" src="https://user-images.githubusercontent.com/126822453/222604044-7523c9d2-d829-4395-8b58-acfa3ae7419b.png">
+
+3. You will see a very similar screen than you connect via SSH. Once you open the windows, the system will ask you for 2-factor authentication via the Duo app. Once authentication is completed, you should be connected to Roar.
+
+<img width="550" alt="image" src="https://user-images.githubusercontent.com/126822453/222604111-261c0df2-6635-4d96-b38a-40e281b3246f.png">
+
+
+## Interactive Desktop
+
+Unlike SSH or shell access to submit.aci.ics.psu.edu, Opening an interactive desktop means you are **[requesting resources](https://www.icds.psu.edu/computing-services/roar-user-guide/roar-system-layout/)** from the Roar. You can run your code, get the results, and monitor your job. It is a "virtual" computer you are borrowing from the university. 
+
+1. Go to https://portal2.aci.ics.psu.edu
+2. Click "Interactive Apps" from the top menu, then click "ACI RHEL7 Interactive Desktop."
+
+<img width="550" alt="image" src="https://user-images.githubusercontent.com/126822453/222604839-f6b32b04-d8f6-48c3-b1e1-e8264f00a584.png">
+
+3. You can launch an interactive desktop using the below configurations - 
+  * Desktop Environment - MATE Gnome2
+  * Allocation - Open (OR choose paid allocation if you have any)
+  * Number of hours - You can use up to 48 hours if using Open allocation, and more time can be used if you use paid allocation.
+  * Node type - ACI-i is only available for open account submissions. Other node types can be used too.
+
+<img width="550" alt="image" src="https://user-images.githubusercontent.com/126822453/222604853-61c03a37-1ed0-4fd5-8eb0-99e0e9469ac1.png">
+
