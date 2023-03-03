@@ -1,0 +1,1 @@
+Explain what is shot-gun metagenomics.. how it differ from amplicon sequencing (in terms of data structure and processing)
