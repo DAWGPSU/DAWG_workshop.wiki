@@ -93,3 +93,36 @@ Unlike SSH or shell access to submit.aci.ics.psu.edu, Opening an interactive des
 
 <img width="550" alt="image" src="https://user-images.githubusercontent.com/126822453/222604853-61c03a37-1ed0-4fd5-8eb0-99e0e9469ac1.png">
 
+### Launch RStudio Server
+
+You can also launch Rstudio Server from the interactive apps menu. 
+
+1. Go to https://portal2.aci.ics.psu.edu
+2. Click "Interactive Apps" on the top menu bar
+
+<img width="550" alt="Screen Shot 2022-09-16 at 1 01 09 PM" src="https://user-images.githubusercontent.com/77017866/192337338-fce9edfe-57ee-4d1e-acf0-12c1457bb90c.png">
+
+3. Click "Rstudio Server" on the left menu bar
+
+<img width="550" alt="Screen Shot 2022-09-16 at 1 01 23 PM" src="https://user-images.githubusercontent.com/77017866/192337492-d0a7b951-8e31-4242-ae9a-ad6e832c1d2f.png">
+
+4. Requesting Rstudio server
+ * Allocation - open (unless you already have your own paid allocation from your lab)
+ * Environment type - Use predefined environments from the dropdown (unless you want to use R installed in your environment)
+ * Select an R version from the RISE Software Stack - You can select from v3.5.2. to v4.2.2.
+ * Number of hours (up to 48 hours - if you request more times, it will take more time to open the session, so do not request more than what you need)
+ * Select Number of Cores (up to 20 - same has a number of hours, amount of requested resources will affect the time to start the session)
+ * Select Memory per core (in GB) (TOTAL memory you can request in 128 GB ( Number of cores * memory per core = total memory)
+ * Select Note type (If you are using "Open" allocation, leave this as ACI-b Standard or Basic Core)
+
+5. Click "Launch" at the bottom
+    
+6. Wait until the session is open - it would take several minutes; if it does not open later than 30 minutes, there might be something wrong with your setting. 
+
+<When you launch your session and are still "Queued">
+<img width="550" alt="Screen Shot 2022-09-16 at 1 01 58 PM" src="https://user-images.githubusercontent.com/77017866/192339620-4d97f394-aab4-430d-9254-92dd312bb821.png">
+
+<After several minutes, your session is ready to run ("Running")>
+<img width="550" alt="Screen Shot 2022-09-16 at 1 12 49 PM" src="https://user-images.githubusercontent.com/77017866/192339650-ad06199e-3257-4965-951b-52375014be1a.png">
+
+7. Click "Connect to Rstudio Server
