@@ -92,18 +92,18 @@ conda deactivate
 
 Even though you can download and install the bioinformatics package via the conda installer, I prefer to use Mamba, which is a reimplementation of the conda package manager in C++. It provides faster and more convenient installation 
 
-** Install mamba using conda **
+**Install mamba using conda**
 
-Ironically, you need conda to install mamba. As I mentioned, you can always use conda installer to install any conda packages. 
+You need conda to install mamba. As I mentioned, you can always use the conda installer to install conda packages. 
 
 ```
 conda install -c conda-forge mamba
 ```
 ![image](https://user-images.githubusercontent.com/126822453/222800684-ee0c40fe-bc4a-4637-a4d4-fda159447a25.png)
 
-** Check the installation **
+**Check the installation**
 
-You can check if your mamba installation was successful by typing below code
+You can check if your mamba installation was successful by typing the below code
 
 ```
 mamba -h
