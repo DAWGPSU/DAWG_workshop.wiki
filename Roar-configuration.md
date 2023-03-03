@@ -2,7 +2,7 @@ The Roar supercomputer is Penn State's high-performance research cloud. Anyone w
 
 For more information, please visit [the Roar website](https://www.icds.psu.edu/computing-services/).
 
-# Request Roar account
+# 1. Request Roar account
 
 1. Go to https://www.icds.psu.edu/computing-services/roar-user-guide/
 2. Click the "Account Request" box at the Top-right side of the page
@@ -19,7 +19,7 @@ of them, but we will use "Roar" still)
 7. Click "Submit"
 8. Wait 1-2 business days and you will get an email to be approved
 
-# Access to Roar 
+# 2. Access to Roar 
 
 There are a few different ways to access Roar. You can connect via i) ssh, ii) interactive desktop, iii) ACI Shell Access.
 
