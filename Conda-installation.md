@@ -101,16 +101,48 @@ conda install -c conda-forge mamba
 ```
 ![image](https://user-images.githubusercontent.com/126822453/222800684-ee0c40fe-bc4a-4637-a4d4-fda159447a25.png)
 
-If you see below, you are good to go.
+** Check the installation **
+
+You can check if your mamba installation was successful by typing below code
 
 ```
-Preparing transaction: done
-Verifying transaction: done
-Executing transaction: done
+mamba -h
 ```
-
-
-
-
+![image](https://user-images.githubusercontent.com/126822453/222824277-0c538503-7fb2-4e66-bb79-b197901164ce.png)
 
 ##  1-2. package installation
+
+Now you can use the mamba installer (or conda if you prefer) to install bioinformatics packages. You can search and find if your bioinformatics tool was uploaded in conda repository (https://anaconda.org). 
+
+1. Go to https://anaconda.org
+
+![image](https://user-images.githubusercontent.com/126822453/222825235-44ee3599-2e6f-4392-8072-c6baf9ac58e5.png)
+
+2. Search the package you want to install
+3. Click the package name
+
+4. follow the conda install instructions; please replace "conda" with "mamba" if you want to use the mamba installer
+
+![image](https://user-images.githubusercontent.com/126822453/222825138-00e8aa3e-1ca4-43e7-8b43-0d57b517410e.png)
+
+For example, if you want to install the "AdapterRemoval" package, you can type below -
+
+```
+## using conda installer
+conda install -c bioconda adapterremoval
+
+## using mamba install
+mamba install -c bioconda adapterremoval
+```
+
+The results should be the same. One fantastic thing about conda/mamba is that they download and install all the required and optional dependencies together with the package, so you don't have to have a headache installing individual dependencies. 
+
+![image](https://user-images.githubusercontent.com/126822453/222825973-746f8352-22e9-4329-9b0d-9db0262a0708.png)
+![image](https://user-images.githubusercontent.com/126822453/222826017-cd852288-d18a-4f23-8099-7753647199b5.png)
+
+5. Check your installation 
+```
+adapterremoval --help
+```
+
+If your terminal print the whole list of parameters, your installation is successful. yay!
