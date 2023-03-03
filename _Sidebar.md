@@ -7,3 +7,4 @@
   * [[Data processing]]
   * [[Taxonomy alignment tools]]
 ---------------------------------
+* Metagenomics workshop
