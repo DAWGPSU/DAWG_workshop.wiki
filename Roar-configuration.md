@@ -23,7 +23,7 @@ of them, but we will use "Roar" still)
 
 There are a few different ways to access Roar. You can connect via i) ssh, ii) interactive desktop, iii) ACI Shell Access.
 
-## Set up ssh connection
+## 2-1. Set up ssh connection
 
 Please note that we are connecting the "**submission portal**," the batch portion of Roar. You CANNOT use the full resources of computation power if you run your job from the submission portal, and it is highly not recommended. In the later part of the instruction, we will also cover how to submit your job using the "qsub" command. You can still navigate your files, and delete and organize files. 
 
@@ -62,7 +62,7 @@ For Windows users, you need external programs to connect SSH ([Putty](https://ww
 
 3. The system will ask you for 2-factor authentication via the Duo app once you open the windows. Once authentication is completed, you should be connected to Roar. 
 
-## ACI shell access
+## 2-2. ACI shell access
 
 You can connect to the submission portal via web-based shell access. It is very similar to SSH, so consider using this approach if you have a problem connecting via SSH. 
 
@@ -76,7 +76,7 @@ You can connect to the submission portal via web-based shell access. It is very 
 <img width="550" alt="image" src="https://user-images.githubusercontent.com/126822453/222604111-261c0df2-6635-4d96-b38a-40e281b3246f.png">
 
 
-## Interactive Desktop
+## 2-3. Interactive Desktop
 
 Unlike SSH or shell access to submit.aci.ics.psu.edu, Opening an interactive desktop means you are **[requesting resources](https://www.icds.psu.edu/computing-services/roar-user-guide/roar-system-layout/)** from the Roar. You can run your code, get the results, and monitor your job. It is a "virtual" computer you are borrowing from the university. 
 
