@@ -1,4 +1,3 @@
-# 1. What is conda?
-# 2. miniconda3 installation
-##  2-1. mamba installation
-##  2-2. package installation
+# 1. miniconda3 installation
+##  1-1. mamba installation
+##  1-2. package installation
