@@ -19,7 +19,8 @@
       * [Packages installation](https://github.com/DAWGPSU/DAWG_workshop/wiki/Conda-installation#1-2-package-installation)
 ---------------------------------
 * Metagenomics workshop
+  * [[[Metagnomics background]]
   * [[Data processing]]
-    * [Quality check](https://github.com/DAWGPSU/DAWG_workshop/wiki/Data-processing#quality-check)
-    * [Adapter removal](https://github.com/DAWGPSU/DAWG_workshop/wiki/Data-processing#adapter-removal)
+    * [Quality Check](https://github.com/DAWGPSU/DAWG_workshop/wiki/Data-processing#quality-check)
+    * [Adapter Removal](https://github.com/DAWGPSU/DAWG_workshop/wiki/Data-processing#adapter-removal)
   * [[Taxonomy alignment tools]]
