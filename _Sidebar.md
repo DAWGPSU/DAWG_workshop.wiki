@@ -16,7 +16,7 @@
   * [[Conda installation]]
     * [miniconda3 installation](https://github.com/DAWGPSU/DAWG_workshop/wiki/Conda-installation#1-miniconda3-installation)
       * [mamba installation](https://github.com/DAWGPSU/DAWG_workshop/wiki/Conda-installation#1-1-mamba-installation)
-      * [[packages installation]](https://github.com/DAWGPSU/DAWG_workshop/wiki/Conda-installation#1-2-package-installation)
+      * [Packages installation](https://github.com/DAWGPSU/DAWG_workshop/wiki/Conda-installation#1-2-package-installation)
 ---------------------------------
 * Metagenomics workshop
   * [[Data processing]]
