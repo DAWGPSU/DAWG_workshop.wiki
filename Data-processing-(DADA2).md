@@ -1,18 +1,16 @@
-# DAWG workshop - Oct 7th
-## Processing sequence data into abundance matrix with taxonomy identification
+**Processing sequence data into abundance matrix with taxonomy identification**
 
-## Background
-
-### From sample to sequence to data
+**Background**
 
 #### Type of sequencing ####
-![image](https://user-images.githubusercontent.com/77017866/193500525-9bb0e0c1-0473-4c4b-8544-ee5e54297c1a.png )
 
 **Amplicon sequencing**
 Amplicon sequencing of marker-genes (e.g. 16S, 18S, ITS) involves using specific primers that target a specific gene or gene fragment. It is used for taxonomic classification and community structure changes in response to a treatment, environmental gradients and time. Also, this technology can focus on microbial DNAs extracted from sample (avoid host DNA contamination)
 
 **Metagenomics**
 Shotgun metagenomic sequencing aims to amplify all the accessible DNA of a mixed community. It uses random primers and therefore suffers much less from pcr bias. Metagenomics provides a window into the taxonomy and functional potential of a sample. However, it takes more data to complete, and if your sample contains complicated host DNA, one would end up discarding too much data
+
+![image](https://user-images.githubusercontent.com/77017866/193500525-9bb0e0c1-0473-4c4b-8544-ee5e54297c1a.png )
 
 
 #### Sequencing platform ####
@@ -37,19 +35,17 @@ Shotgun metagenomic sequencing aims to amplify all the accessible DNA of a mixed
 4. Data generation
 5. Downstream analysis
 
-#### More information about Microbiome center KickStart Workshop at https://github.com/Penn-State-Microbiome-Center/KickStart-Workshop-2022
+More information about Microbiome center KickStart Workshop at https://github.com/Penn-State-Microbiome-Center/KickStart-Workshop-2022
 
-## Background
+**DADA2 pipeline**
 
-## DADA2 pipeline
-#### What is DADA2?
+**What is DADA2?**
+
 Divisive Amplicon Denoising Algorithm (DADA)
 
+**Pipeline overview with annotation**
 
-
-### Pipeline overview with annotation
-
-#### 1. Install Packages ####
+**1. Install Packages**
 If you already install those packages before coming to workshop, please skip this step
 
 ```
@@ -61,7 +57,7 @@ library(Biostrings)
 library(ShortRead)
 ```
 
-#### 2. Install optional bioinformatics program ####
+**2. Install optional bioinformatics program**
 **cutadapt (https://cutadapt.readthedocs.io/en/stable/)**
 Cutadapt finds and removes adapter sequences, primers, poly-A tails and other types of unwanted sequence from your high-throughput sequencing reads.
 
@@ -78,7 +74,7 @@ pip3 install --user --upgrade cutadapt
 
 Copy that part to the script
 
-#### 3. Set working directory and identify file paths
+**3. Set working directory and identify file paths**
 
 1. Go to terminal (Linux command-line interpreter)
 
@@ -95,7 +91,7 @@ ls     # check if you can see the list of files
 pwd     # copy the output of this command - your file directory
 ```
 
-#### 4. Processing/filtering 16S rRNA Illumina amplicon dataset
+**4. Processing/filtering 16S rRNA Illumina amplicon dataset**
 
 1. Set Working directory 
 ````
@@ -163,7 +159,7 @@ rbind(FWD.ForwardReads = sapply(FWD.orients, primerHits, fn = fnFs[[1]]),
 ```
 Check how many primer sequences were hit to your files
 
-5. Remove primers using cutadapt
+**Remove primers using cutadapt**
 ```
 cutadapt <- "/change to wherever cutadapt is located/cutadapt" 
 system2(cutadapt, args = "--version")
