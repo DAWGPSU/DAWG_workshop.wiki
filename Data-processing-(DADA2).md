@@ -1,5 +1,3 @@
-**Processing sequence data into abundance matrix with taxonomy identification**
-
 **Background**
 
 **Type of sequencing**
