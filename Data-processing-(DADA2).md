@@ -39,7 +39,12 @@ More information about Microbiome center KickStart Workshop at https://github.co
 
 **What is DADA2?**
 
-Divisive Amplicon Denoising Algorithm (DADA)
+
+![](https://benjjneb.github.io/dada2/images/DADA2_Logo_Text_noVer_640px.png)
+
+Divisive Amplicon Denoising Algorithm (DADA) Fast and accurate sample inference from amplicon data with single-nucleotide resolution.
+
+For detailed explanation - https://benjjneb.github.io/dada2/
 
 **Pipeline overview with annotation**
 
