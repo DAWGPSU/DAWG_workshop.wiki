@@ -1,12 +1,15 @@
 Welcome to DAWG wiki.
 
-The data analysis working group (DAWG) is a group of students, post-docs, staff, and faculty that come together to analyze high-throughput sequencing data. DAWG meets monthly for a 2-hour workshop provided by DAWG directors. 
+[The data analysis working group (DAWG)](https://www.huck.psu.edu/institutes-and-centers/microbiome-center/education/clubs) is a group of students, post-docs, staff, and faculty that come together to analyze high-throughput sequencing data. DAWG meets monthly for a 2-hour workshop provided by DAWG directors. 
 
 While our main goal is to provide training to the Microbiome Center members on how to process and analyze sequencing datasets, we aim to:
 
 * Utilize the skills of our Microbiome Center members to help researchers process and analyze sequencing data, culminating in results for a grant application or publication.
 * Provide an opportunity for students/post-docs to further develop skills as group leaders of DAWG by creating and delivering their workshop
 * Help build collaborations between members of the Microbiome Center and other Penn State researchers who are interested in microbiome research
+
+This Wiki provides multiple resources that are helpful for someone who is starting to work with microbiome datasets. Contents are organized from DAWG's previous workshops prepared by formal and current DAWG directors. I acknowledged everyone for their hard work.  
+
 
 **TABLE OF CONTENTS**
 
