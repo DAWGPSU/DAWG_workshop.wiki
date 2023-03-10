@@ -34,6 +34,4 @@ Per base sequence quality is important to check quality scores over each positio
 Adapter content indicates known adapter sequences in your data. 
 
 
-
-
 ## Adapter removal
