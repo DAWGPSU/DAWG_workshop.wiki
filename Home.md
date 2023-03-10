@@ -29,12 +29,14 @@ This Wiki provides multiple resources that are helpful for someone who is starti
       * [Interacitve mode](https://github.com/DAWGPSU/DAWG_workshop/wiki/Submitting-Job-to-Roar#2-1-interactive-mode)
       * [Script mode](https://github.com/DAWGPSU/DAWG_workshop/wiki/Submitting-Job-to-Roar#2-2-script-mode)
   * [[Data transfer]]
+    * [Using scp](https://github.com/DAWGPSU/DAWG_workshop/wiki/Data-transfer#1-using-scp-secure-copy-command)
+    * [Using Roar portal](https://github.com/DAWGPSU/DAWG_workshop/wiki/Data-transfer#2-using-roar-portal)
   * [[Conda installation]]
     * [miniconda3 installation](https://github.com/DAWGPSU/DAWG_workshop/wiki/Conda-installation#1-miniconda3-installation)
       * [mamba installation](https://github.com/DAWGPSU/DAWG_workshop/wiki/Conda-installation#1-1-mamba-installation)
       * [Packages installation](https://github.com/DAWGPSU/DAWG_workshop/wiki/Conda-installation#1-2-package-installation)
 ---------------------------------
-* Metagenomics workshop
+* Metagenomics workshop (In progress)
   * [[Metagnomics background]]
   * [[Data processing]]
     * [Quality Check](https://github.com/DAWGPSU/DAWG_workshop/wiki/Data-processing#quality-check)
