@@ -20,6 +20,12 @@ Some people think that shotgun metagenomics is a much more powerful tool than am
 
 **Advantages and disadvantages of each approaches**
 
-Platform|Advantages|Disadvantages
+Category|Amplicon sequencing|Metagnomics
 --|--|--
-Shotgun metagenomics|ttt|ggg
+Bacterial coverage|High|Limited
+Host contamination|No|Yes
+False positives|low|high
+Taxonomy resolution|Genus or species|Species or strains
+Functional profiling|limited|Yes
+
+
