@@ -13,6 +13,10 @@
     * [Using qsub](https://github.com/DAWGPSU/DAWG_workshop/wiki/Submitting-Job-to-Roar#2-using-qsub)
       * [Interacitve mode](https://github.com/DAWGPSU/DAWG_workshop/wiki/Submitting-Job-to-Roar#2-1-interactive-mode)
       * [Script mode](https://github.com/DAWGPSU/DAWG_workshop/wiki/Submitting-Job-to-Roar#2-2-script-mode)
+    * [Data transfer](https://github.com/DAWGPSU/DAWG_workshop/wiki/Submitting-Job-to-Roar#3-data-transfer)
+      * [Using scp command](https://github.com/DAWGPSU/DAWG_workshop/wiki/Submitting-Job-to-Roar#3-1-using-scp-secure-copy-command)
+      * [Using Roar portal](https://github.com/DAWGPSU/DAWG_workshop/wiki/Submitting-Job-to-Roar#3-2-using-roar-portal)
+
   * [[Conda installation]]
     * [miniconda3 installation](https://github.com/DAWGPSU/DAWG_workshop/wiki/Conda-installation#1-miniconda3-installation)
       * [mamba installation](https://github.com/DAWGPSU/DAWG_workshop/wiki/Conda-installation#1-1-mamba-installation)
