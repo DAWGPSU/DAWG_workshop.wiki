@@ -12,7 +12,7 @@ https://www.sciencedirect.com/science/article/pii/S0092867419307755
 
 https://www.nature.com/articles/nmeth.4458
 
-# MALT 
+# MALT (MEGAN alignment tool)
 
 # Kraken2 (and Bracken)
 
