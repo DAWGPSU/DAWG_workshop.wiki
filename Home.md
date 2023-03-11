@@ -42,6 +42,10 @@ This Wiki provides multiple resources that are helpful for someone who is starti
     * [Quality Check](https://github.com/DAWGPSU/DAWG_workshop/wiki/Data-processing#quality-check)
     * [Adapter Removal](https://github.com/DAWGPSU/DAWG_workshop/wiki/Data-processing#adapter-removal)
   * [[Taxonomy alignment tools]]
+    * [MALT](https://github.com/DAWGPSU/DAWG_workshop/wiki/Taxonomy-alignment-tools#malt)
+    * [Kraken2 (and Bracken)](https://github.com/DAWGPSU/DAWG_workshop/wiki/Taxonomy-alignment-tools#kraken2-and-bracken)
+    * [mOTU](https://github.com/DAWGPSU/DAWG_workshop/wiki/Taxonomy-alignment-tools#motu)
+    * [MetaPhlAn](https://github.com/DAWGPSU/DAWG_workshop/wiki/Taxonomy-alignment-tools#metaphlan)
 
 ----------------------------------
 * Amplicon sequencing workshop
