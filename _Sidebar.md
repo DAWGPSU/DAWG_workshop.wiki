@@ -29,7 +29,7 @@
   * [[Taxonomy alignment tools]]
     * [MALT](https://github.com/DAWGPSU/DAWG_workshop/wiki/Taxonomy-alignment-tools#malt)
     * [Kraken2 (and Bracken)](https://github.com/DAWGPSU/DAWG_workshop/wiki/Taxonomy-alignment-tools#kraken2-and-bracken)
-    * [mOTUs](https://github.com/DAWGPSU/DAWG_workshop/wiki/Taxonomy-alignment-tools#motus)
+    * [mOTU](https://github.com/DAWGPSU/DAWG_workshop/wiki/Taxonomy-alignment-tools#motu)
     * [MetaPhlAn](https://github.com/DAWGPSU/DAWG_workshop/wiki/Taxonomy-alignment-tools#metaphlan)
 
 ----------------------------------
