@@ -108,7 +108,10 @@ mamba install -c bioconda kraken-biom ## Install kraken-biom
 kraken-biom S1.report S2.report S3.report --max P --min S ## change the max and min taxonomic level as phylum(P) and species(S)
 ```
 
-# mOTUs
+# mOTU
+
+mOTU
+
 
 # MetaPhlAn
 
