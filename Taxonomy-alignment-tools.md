@@ -110,9 +110,107 @@ kraken-biom S1.report S2.report S3.report --max P --min S ## change the max and 
 
 # mOTU
 
-mOTU
+[mOTU](https://github.com/motu-tool/mOTUs) is a computational tool that estimates relative abundance of known and unknown microbial community members using metagenomic shotgun data. 
 
+One of the notable advantage of using mOTU is that they are using extended amount of data not just from complete genome sequences, but also metagenomic samples and meta genome assembled genomes (MAGs). On the other hands, they are extracting marker genes and mOTUs (~species) contained in the mOTUs database, meaning that they are extracting marker gene sequences from the entire database and apply for the classification. 
+
+Reference : https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-022-01410-z
+
+![image](https://user-images.githubusercontent.com/126822453/224512388-d960d55a-7d37-4887-9525-3c13279b8ccd.png)
+
+A mOTUs database is composed of three types of mOTUs:
+
+ref-mOTUs, which represent known species,
+meta-mOTUs, which represent unknown species obtained from metagenomic samples,
+ext-mOTUs, which represent unknown species obtained from MAGs.
+
+![image](https://user-images.githubusercontent.com/126822453/224512401-8e7a834b-97a9-462d-b4b6-9e72ae1342d9.png)
+
+![image](https://user-images.githubusercontent.com/126822453/224512407-3df097e5-c536-4c58-9e08-2a6cb744d038.png)
+
+When profiling a meta gnomic sample, each reads will be mapped to the genes in the different mOTUs (marker genes)
+
+
+**Installation**
+```
+mamba install -c bioconda motus
+```
+
+**Classification**
+
+Classification for one sample
+```
+## Automated pipeline from raw reads to profile
+motus profile -f [forward fastq file] -r [reverse fastq file] -t [number of threads] > [output file name.txt]
+
+## Independent steps
+motus map_tax -f [forward fastq file] -r [reverse fastq file] -o [output .sam file]
+motus calc_mgc -i [output .sam file from the previous step] -o [output .count file]
+motus calc_motu -i [output .count file from the previous step] > [output file name as .txt]
+
+
+## Merge multiple runs into the one file
+motus profile -f [forward fastq file 1] -r [reverse fastq file 1] -t [number of threads] > [output file name .txt 1]
+motus profile -f [forward fastq file 2] -r [reverse fastq file 2] -t [number of threads] > [output file name .txt 2]
+motus profile -f [forward fastq file 3] -r [reverse fastq file 3] -t [number of threads] > [output file name .txt 3]
+
+motus merge -i [output file name .txt 1],[output file name .txt 2],[output file name .txt 2] > all_sample_profiles.txt
+```
+
+OR
+
+You can profile multiple samples at once
+```
+motus profile -f sample1_run1_for.fastq,sample1_run2_for.fastq -r sample1_run1_rev.fastq,sample1_run2_rev.fastq -s sample1_run1_single.fastq > taxonomy_profile.txt
+```
+
+**Results**
+
+TBD
 
 # MetaPhlAn
 
-...
+MetaPhlAn relies on unique clade-specific marker genes identified from ~1M microbial genomes. The latest version of MetaPhlAn (MetaPhlAn4) is based on 1.01M prokaryotic reference and MAGs. 
+
+For more information, please read the original paper of MetaPhlAn4 - https://www.nature.com/articles/s41587-023-01688-w
+
+![image](https://user-images.githubusercontent.com/126822453/224512918-7c8cf01a-18fa-4954-aa96-f9f69aaeabe7.png)
+
+**Blanco-Miguez et al., 2023, Figure 1.: MetaPhlAn 4 integrates reference sequences from isolate and metagenome-assembled genomes for metagenome taxonomic profiling.** a, From a collection of 1.01 M bacterial and archeal reference genomes and metagenomic-assembled genomes (MAGs) spanning 70,927 species-level genome bins (SGBs), our pipeline defined 5.1 M unique SGB-specific marker genes that are used by MetaPhlAn 4 (avg., 189 ± 34 per SGB). b, The expanded marker database allows MetaPhlAn 4 to detect the presence and estimate the relative abundance of 26,970 SGBs, 4,992 of which are candidate species without reference sequences (uSGBs) defined by at least five MAGs. The profiling is performed firstly by (1) aligning the reads of input metagenomes against the markers database, then (2) discarding low-quality alignments and (3) calculating the robust average coverage of the markers in each SGB that (4) are normalized across SGBs to report the SGB relative abundances (see Methods). All data are presented as mean ± s.d.
+
+
+**Installation**
+
+```
+mamba install -c conda-forge -c bioconda metaphlan
+
+## Install database 
+metaphlan --install --bowtie2db [database installation folder]
+```
+
+***Classification**
+
+Important! The MetaPhlAn 4 database has been substantially increased in comparison with the previous 3.1 version. Thus, for running MetaPhlAn 4, a minimum of 15GB or memory is needed.
+
+```
+metaphlan [forward_reads.fastq,reverse_reads.fastq] --bowtie2out output.bowtie2.bz2 
+          --nproc 5 --input_type fastq --unclassified_estimation -o profiled_metagenome.txt
+          --bowtie2db [installed database folder]
+
+--nproc : Number of processor
+--input_type : type of sample extension
+--unclassified_estimation : Estimate unclassified reads
+-o: output file name
+--bowtie2db: Installed database location from the database installation step
+```
+
+Merge multiple tables into one
+
+```
+merge_metaphlan_tables.py metaphlan_output1.txt metaphlan_output2.txt metaphlan_output3.txt > output/merged_abundance_table.txt
+
+```
+
+**Results**
+
+TBD
