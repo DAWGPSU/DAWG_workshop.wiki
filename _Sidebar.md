@@ -39,7 +39,7 @@
     * [Overall composition](https://github.com/DAWGPSU/DAWG_workshop/wiki/Basic-analyses#overall-composition)
     * [Alpha diversity](https://github.com/DAWGPSU/DAWG_workshop/wiki/Basic-analyses#alpha-diversity)
     * [Beta diversity](https://github.com/DAWGPSU/DAWG_workshop/wiki/Basic-analyses#beta-diversity)
-  * [[Advanced analyses]] (in progress)
+  * [[Advanced analyses]]  (in progress)
     * [Differential abundance test](https://github.com/DAWGPSU/DAWG_workshop/wiki/Advanced-analyses#differential-abundance-test-aldex2)
     * [Network analysis](https://github.com/DAWGPSU/DAWG_workshop/wiki/Advanced-analyses#network-analysis)
     * [Machine learning](https://github.com/DAWGPSU/DAWG_workshop/wiki/Advanced-analyses#machine-learning)
