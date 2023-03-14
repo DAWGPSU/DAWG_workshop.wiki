@@ -169,7 +169,7 @@ motus profile -f sample1_run1_for.fastq,sample1_run2_for.fastq -r sample1_run1_r
 
 **Results**
 
-TBD
+[Check example mOTUs output files](https://github.com/DAWGPSU/DAWG_workshop/tree/b74fc2a583e727bcd4fb740550e160a59100acd1/Example_output_Mar17/motus)
 
 # MetaPhlAn
 
