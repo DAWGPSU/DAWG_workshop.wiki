@@ -191,7 +191,7 @@ mamba install -c conda-forge -c bioconda metaphlan
 metaphlan --install --bowtie2db [database installation folder]
 ```
 
-***Classification**
+**Classification**
 
 Important! The MetaPhlAn 4 database has been substantially increased in comparison with the previous 3.1 version. Thus, for running MetaPhlAn 4, a minimum of 15GB or memory is needed.
 
