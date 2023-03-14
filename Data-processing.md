@@ -35,3 +35,35 @@ Adapter content indicates known adapter sequences in your data.
 
 
 ## Adapter removal
+
+AdapterRemoval removes adapter seqeunces from FASTQ files while also trim low quality bases. This program can process both single end and paired end data. It can also be used to merge overlapping paired-ended reads into (longer) consensus sequences. Furthermore, AdapterRemoval can generate a consensus adapter sequence for paired-ended reads. The program can also demultiplex data. 
+
+In short, AdapterRemoval is a comprehensive tool that exhibits good performance in terms of sensitivity and specificity. 
+
+To run AdapterRemoval on a single sample 
+```  
+AdapterRemoval --file1 P1_PortugeseKing.pair1_100k.fastq --file2 P1_PortugeseKing.pair2_100k.fastq --trimns \
+--trimqualities --minquality 20 --collapse --minlength 25 \
+--output1 P1_PortugeseKing_trimmed_R1.fastq --output2 P1_PortugeseKing_trimmed_R2.fastq \
+--outputcollapsed P1_PortugeseKing_trimmed_merged.fastq --settings P1_PortugeseKing_AdapterRemoval.txt;done;
+
+AdapterRemoval --file1 P2_PortugeseKing.pair1_100k.fastq --file2 P2_PortugeseKing.pair2_100k.fastq --trimns \
+--trimqualities --minquality 20 --collapse --minlength 25 \
+--output1 P2_PortugeseKing_trimmed_R1.fastq --output2 P2_PortugeseKing_trimmed_R2.fastq \
+--outputcollapsed P2_PortugeseKing_trimmed_merged.fastq --settings P2_PortugeseKing_AdapterRemoval.txt;done;
+```
+
+To run AdapterRemoval in a loop  
+
+```
+arr=(
+"P1_PortugeseKing"
+"P2_PortugeseKing")
+
+for i in "${arr[@]}";
+ do
+        echo "$i"
+AdapterRemoval --file1 "$i".pair1_100k.fastq --file2 "$i".pair2_100k.fastq --trimns \
+--trimqualities --minquality 20 --collapse --minlength 25 \
+--output1 "$i"_trimmed_R1.fastq --output2 "$i"_trimmed_R2.fastq \
+--outputcollapsed "$i"_trimmed_merged.fastq --settings "$i"_AdapterRemoval.txt;done;
