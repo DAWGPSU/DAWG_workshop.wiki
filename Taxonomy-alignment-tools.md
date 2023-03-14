@@ -14,6 +14,112 @@ https://www.nature.com/articles/nmeth.4458
 
 # MALT (MEGAN alignment tool)
 
+Methods for analyzing shotgun sequencing can be placed into three broad categories: assembly-based, alignment-free, and alignment-based. Assembly-based approaches require merging overlapping DNA fragments into longer sequences which can be assembled into whole genomes. However, this is not always possible. Alignment-free methods involve the DNA sequences themselves, such as matches of k-mers between reference genomes and the DNA sequences within a sample. This approach has shown to be produce a high number of misclassifications and false positives. Alignment-based methods, on the other hand, require the alignment of DNA fragments to previously characterized reference sequences using alignment algorithms. Many alignment tools exist, but it has been shown that MALT (MEGAN Alignment tool) outperforms the other ones. 
+
+MALT is an alignment-based tool that allows researchers to query DNA sequences against reference databases. MALT can align nucleotide sequences to nucleotide databases (MALTn) or nucleotide to amino acid databases (MALTx). 
+
+In this section, you will be given the code that is used to index the reference database, align sequences to the database, and convert these into RMA files. RMA files store reads, alignments, as well as taxonomic and functional classification information for a given sample. The file is indexed so that it is easy to access the reads and alignments. 
+
+Index the reference database 
+```
+malt-build -i RefSeqONLY-Assembly-Arch-Bact-Genome-Chromosome-Scaffold-27-7-17/CATTED-arch-bact.fna.gz -d MALT_BUILD \
+--sequenceType DNA > malt-build.log
+```
+
+Make sure the malt environment is active 
+```
+source env_malt_038.sh
+```
+
+#### Align sequences against database using malt-run
+```
+# set variables
+# directories where you store the samples 
+SAMPLE_FOLDER=Samples
+
+# path where you store the database 
+DATABASE=/store/common/data/MALT_BUILD_v_0.6.1
+
+# save the RMA output files to a specific folder 
+mkdir RMA_FILES
+RMA=RMA_FILES
+
+# save the BLAST output files to a specific folder 
+mkdir BLAST_FILES
+BLAST_FILES=BLAST_FILES
+
+# begin malt-run
+malt-run -i $SAMPLE_FOLDER/P1_PortugeseKing_trimmed_merged.fastq -d $DATABASE --mode BlastN -at SemiGlobal --minPercentIdentity 90 --minSupport 0 --maxAlignmentsPerQuery 25 --gapOpen 7 --gapExtend 3 --band 4 -o RMA_FILES --memoryMode load --verbose true -t 40 --alignments RMA_FILES --format Text
+
+malt-run -i $SAMPLE_FOLDER/P2_PortugeseKing_trimmed_merged.fastq -d $DATABASE --mode BlastN -at SemiGlobal --minPercentIdentity 90 --minSupport 0 --maxAlignmentsPerQuery 25 --gapOpen 7 --gapExtend 3 --band 4 -o RMA_FILES --memoryMode load --verbose true -t 40 --alignments RMA_FILES --format Text
+```
+
+#### options for malt-run 
+-m --mode; legal values include BlastN, BlastP, BlastX 
+
+-at --alignmentType; type of alignment to be performed. Default value is Local. Legal values include Local, SemiGlobal. 
+
+--minPercentIdentity; minimum percent identity used by LCA algorithm (default: 0) 
+
+--minSupport; minimum support value for LCA algorithm 
+
+--maxAlignmentsPerQuery; maximum alignments per query (default: 25)
+
+--gapOpen; gap open penalty (default: 11)
+
+--gapExtend; gap extension penalty (default: 1) 
+
+--band; band width for banded alignment (default: 4)
+
+-o; output RMA files 
+
+--memoryMode; memory mode (default: load, page, map)
+
+--verbose; read out each command line option (default: false) 
+
+--alignments; output alignment files 
+
+--format; output alignment format (default: SAM), legal values: SAM, Tab, Text
+
+#### Run blast2rma 
+blast2rma is similar to the sam2rma program as it generates RMA files from BLAST output. 
+```
+blast2rma -i $RMA/P1_PortugeseKing.blastn -r $SAMPLE_FOLDER/P1_PortugeseKing_trimmed_merged.fastq -o $BLAST_FILES/P1_PortugeseKing.blast2rma -ms 44 -me 0.01 -f BlastText -supp 0.1 -alg weighted -lcp 80 -t 40 -v --blastMode BlastN
+
+blast2rma -i $RMA/P2_PortugeseKing.blastn -r $SAMPLE_FOLDER/P2_PortugeseKing_trimmed_merged.fastq -o $BLAST_FILES/P1_PortugeseKing.blast2rma -ms 44 -me 0.01 -f BlastText -supp 0.1 -alg weighted -lcp 80 -t 40 -v --blastMode BlastN
+```
+
+##### options for blast2rma 
+-i; input BLAST files 
+
+-r; reads file(s) (fasta or fastq)
+
+-o; output file
+
+-ms, --minScore; Min score (default: 50.0) 
+
+-me, --maxExpected; Max expected (default: 0.01)
+
+-f; format, input file format 
+
+-supp, --minSupportPercent; min support as percet of assigned reads (default: 0.01)
+
+-alg, --lcaAlgorithm; set the LCA algorithm to use for taxonomic assignment, legal values: naive, weighted, longReads
+
+-lcp, --lcaCoveragePercent; set thhe percent for the LCA to cover (default: 100.0)
+
+-t; threads 
+
+-v; verbose commands 
+
+--blastMode; legal values BlastN, BlastP, BlastX, Classifier
+
+
+#### Run malt-run and blast2rma in a loop on all samples 
+```
+nohup cat Samples.txt | while read samples; do malt-run -i $samples -d $DATABASE --mode BlastN -at SemiGlobal --minPercentIdentity 90 --minSupport 0 --maxAlignmentsPerQuery 25 --gapOpen 7 --gapExtend 3 --band 4 -o RMA_FILES --memoryMode load --verbose true -t 40 --alignments RMA_FILES --format Text ; blast2rma -i $RMA/$samples.blastn.gz -r $samples -o $BLAST_FILES/$samples.blast2rma -ms 44 -me 0.01 -f BlastText -supp 0.1 -alg weighted -lcp 80 -t 40 -v --blastMode BlastN ; done
+```
+
 # Kraken2 (and Bracken)
 
 [Kraken 2](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-019-1891-0) is the newest version of Kraken, a taxonomic classification system using exact k-mer matches to achieve high accuracy and fast classification speeds. This classifier matches each k-mer within a query sequence to the lowest common ancestor (LCA) of all genomes containing the given k-mer. The k-mer assignments inform the classification algorithm.
