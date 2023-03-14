@@ -99,7 +99,8 @@ bracken -d kraken2_database -i <.k2report file from the previous step> -r <read_
 
 **Results report**
 
-TBD
+[Check example Kraken2/Bracken output files](https://github.com/DAWGPSU/DAWG_workshop/tree/fc9c1f8f516b5f839c14d03af1a76abf8de61202/Example_output_Mar17/Kraken_bracken)
+
 
 **Create biom file from multiple Kraken2/Bracken reports**
 
@@ -134,6 +135,8 @@ When profiling a meta gnomic sample, each reads will be mapped to the genes in t
 **Installation**
 ```
 mamba install -c bioconda motus
+# Download the mOTUs database (~3.5GB)
+motus downloadDB
 ```
 
 **Classification**
