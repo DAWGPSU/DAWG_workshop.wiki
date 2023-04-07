@@ -174,7 +174,7 @@ kraken2-build --download-library bacteria --db <desired db name>
 
 Run Kraken2 to classify all reads in each sample
 ```
-kraken2 --db kraken2_database <sample_pair1.fastq file> <sample_pair2.fastq.file> 
+kraken2 --db kraken2_database <sample_pair1.fastq file> <sample_pair2.fastq.file> --report
         --output <FILENAME> --paired --classified-out <FILENAME_CLASSIFIED> --threads 20
 
 --output : output file name as FILENAME
