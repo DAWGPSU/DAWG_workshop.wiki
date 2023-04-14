@@ -140,7 +140,7 @@ Once the adapters for all your samples have been removed, you are now read to pe
 
 ## Sourcetracker2
 
-written by Shaheen Bibi (2023.04)
+written by Susan Tian (2023.04)
 
 Sourceracker2 is a tool to study microbial source using the Gibb's sampler. As a simple explanation to the Gibb's sampling, it randomly draws an instance from the distribution of each variable, and this is conditional to the other values in order to estimate the complex joint distributions of the entire sample. Sourcetracker2 uses  the Gibb's sample as a underlying mechanism to determine the original source to a sink. It works in 4 steps: 
 - randomly assign sequences in a sink to source environment so that the random assignment represents the source that a given sequence sink came from. 
@@ -227,6 +227,8 @@ result %>%
 ```
 
 # Remove contamination (Decontam)
+
+written by Shaheen Bibi (2023.04)
 
 ## Introduction to decontam
 Decontam package facilitates the identification and visualization of contaminants, enabling their elimination and creation of more precide representation
