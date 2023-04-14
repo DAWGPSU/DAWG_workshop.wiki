@@ -226,7 +226,7 @@ result %>%
   )
 ```
 
-#Remove contamination (Decontam)
+# Remove contamination (Decontam)
 
 ## Introduction to decontam
 Decontam package facilitates the identification and visualization of contaminants, enabling their elimination and creation of more precide representation
