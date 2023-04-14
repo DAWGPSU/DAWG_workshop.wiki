@@ -23,6 +23,7 @@
 ---------------------------------
 * Metagenomics workshop (In progress)
   * [[Metagnomics background]]
+  * [[Download data from NCBI (using SRA toolkit]]
   * [[Data processing]]
     * [Quality Check](https://github.com/DAWGPSU/DAWG_workshop/wiki/Data-processing#quality-check)
     * [Adapter Removal](https://github.com/DAWGPSU/DAWG_workshop/wiki/Data-processing#adapter-removal)
