@@ -28,6 +28,7 @@
     * [Quality Check](https://github.com/DAWGPSU/DAWG_workshop/wiki/Data-processing#quality-check)
     * [Adapter Removal](https://github.com/DAWGPSU/DAWG_workshop/wiki/Data-processing#adapter-removal)
     * [Source Traker2](https://github.com/DAWGPSU/DAWG_workshop/wiki/Data-processing#sourcetracker2)
+    * [Decontamination](https://github.com/DAWGPSU/DAWG_workshop/wiki/Data-processing#remove-contamination-decontam)
   * [[Taxonomy alignment tools]]
     * [MALT](https://github.com/DAWGPSU/DAWG_workshop/wiki/Taxonomy-alignment-tools#malt)
     * [Kraken2 (and Bracken)](https://github.com/DAWGPSU/DAWG_workshop/wiki/Taxonomy-alignment-tools#kraken2-and-bracken)
